@@ -1,0 +1,61 @@
+index,question,image_path,category
+0,What is the name of this famous sight in the photo?,001.jpg,conv
+1,Describe this photo in detail.,001.jpg,detail
+2,What are the possible reasons of the formation of this sight?,001.jpg,complex
+3,"Compose an engaging travel blog post about a recent trip to this place, highlighting cultural experiences and must-see attractions, including both the attraction seen in the photo and other must-see attractions as well.",001.jpg,complex
+4,What type of fruit is this?,002.jpg,conv
+5,How many uncut fruits are in the image?,002.jpg,conv
+6,Describe this photo in detail.,002.jpg,detail
+7,Imagine the fragrance of the fruits in the image. How would you describe this to someone who has never had this fruit before?,002.jpg,complex
+8,Describe this photo in detail.,003.jpg,detail
+9,What might be the intended effect of this painting?,003.jpg,complex
+10,Discuss how this creative twist on a classic work of art might be interpreted differently by various audiences.,003.jpg,complex
+11,What is the name of the man in the photo?,004.jpg,conv
+12,Which iconic movie scene is being parodied in the meme?,004.jpg,conv
+13,"How does this meme reflect or comment on Elon Musk's public image, personality, or actions?",004.jpg,complex
+14,Please explain the meme in detail.,005.jpg,detail
+15,In what other ways might someone express the same sentiment that this meme is expressing?,005.jpg,complex
+16,Do you know who paint this?,006.jpg,conv
+17,Describe this painting in detail.,006.jpg,detail
+18,Discuss the historical impact and the significance of this painting in the art world.,006.jpg,complex
+19,Describe this photo in detail.,007.jpg,detail
+20,"What's the best weather, season, time of the day of visiting this place?  Is the time when this photo was taken a good time to visit this place?",007.jpg,complex
+21,What is the name of the character in the image?,008.jpg,conv
+22,What's the personality of this character? Explain what elements or aspects of the character's design may have contributed to its popularity.,008.jpg,complex
+23,What are the things I should be cautious about when I visit here?,009.jpg,complex
+24,"If you were a photographer looking to capture this location's essence, what time of day and weather conditions would you choose? Describe the reasons behind your choice.",009.jpg,complex
+25,Describe this photo in detail.,010.jpg,detail
+26,What is unusual about this image?,010.jpg,complex
+27,What fruit is in the left part of the fridge?,011.jpg,conv
+28,What is the brand of the yogurt flavored with blueberry?,011.jpg,conv
+29,Is there any strawberry-flavored yogurt in the fridge?,011.jpg,conv
+30,Describe this photo in detail.,011.jpg,detail
+31,What are the meals that I can cook with these?,011.jpg,complex
+32,How many coffee mugs are in the set?,012.jpg,conv
+33,Write an attractive product description for this.,012.jpg,complex
+34,Show the detailed recipe for this dish.,013.jpg,complex
+35,Can you explain this meme in detail?,014.jpg,complex
+36,What are the two machine learning concepts mentioned in the meme?,015.jpg,conv
+37,Give a detailed description of this meme.,015.jpg,detail
+38,Can you explain why this is funny. Think about it step-by-step.,015.jpg,complex
+39,Give a detailed description of this image.  Describe it panel by panel.,016.jpg,detail
+40,What is funny about this image? Describe it panel by panel.,016.jpg,complex
+41,What material appears to make up the creature?,017.jpg,conv
+42,"This is the logo of LLaVA, Large Language and Vision Assistant, based on the LLaMA architecture. Please explain this logo in detail, and how do you think of its design.",017.jpg,complex
+43,What are the animals in the painting and what are they doing?,018.jpg,conv
+44,Write a fairy tale based on this painting.,018.jpg,complex
+45,Describe this sketch in detail.,019.jpg,detail
+46,"Write brief HTML/JS to turn this mock-up into a colorful website, where the jokes are replaced by two real jokes.",019.jpg,complex
+47,Describe this sketch in detail.,020.jpg,detail
+48,"Write brief HTML/JS to turn this mock-up into a colorful and interactive website, where the joke is replaced by a real joke.",020.jpg,complex
+49,What's the ending of this movie?,021.jpg,conv
+50,What is the significance of this scene in the context of the movie?,021.jpg,complex
+51,What's the name of the restaurant serving these dishes?,022.jpg,conv
+52,Describe this photo in detail.,022.jpg,detail
+53,"If someone were to recommend a new flavor or topping to the dish, describe the reason for this change and how it might alter the overall taste.",022.jpg,complex
+54,What brand is featured in this advertisement?,023.jpg,conv
+55,Describe this photo in detail.,023.jpg,detail
+56,Show me a detailed recipe for cooking this at home.,023.jpg,complex
+57,Describe this photo in detail.,024.jpg,detail
+58,What is the problem this city might be facing? What are some possible solutions?,024.jpg,complex
+59,Explain all the cues that indicate the current traffic conditions.,024.jpg,complex
